@@ -1,0 +1,6 @@
+#Welcome to the Desktron-0x07E0 wiki!
+
+##Picking an LED Strip:
+WS2812B LED strips are an excellent choice for any project requiring individually addressable RGB Leds. These strips come in spacings of 30, 60, and 144 LEDs/meter and at various Ingress Protection (IP) ratings.
+To create an even grid spacing for the illusion, the distance between the mirror and the tinted glass should be the same as the distance between each LED on the strip.
+
