@@ -15,3 +15,5 @@ I chose black.
 
 ###IP rating
 Since the LEDs are inside of the desk, they will be fairly well protected - IP30 will do fine.
+
+####I found a perfectly good desk in my back alley, so work on this project has ceased.
